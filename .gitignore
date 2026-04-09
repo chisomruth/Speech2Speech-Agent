@@ -1,0 +1,8 @@
+.env
+Procfile
+*.log
+*.pyc
+__pycache__/    
+.DS_Store
+*.yaml
+.gcloudignore
